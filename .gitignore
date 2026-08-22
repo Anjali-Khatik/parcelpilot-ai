@@ -37,12 +37,6 @@ data/vector_db/
 *.sqlite
 *.sqlite3
 
-# Assessment data pack
-data/documents/*
-!data/documents/.gitkeep
-data/ParcelPilot_Assessment_Data.xlsx
-!data/.gitkeep
-
 # Logs and temporary files
 logs/
 *.log
