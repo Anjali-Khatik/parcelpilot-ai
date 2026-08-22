@@ -29,10 +29,6 @@ htmlcov/
 Thumbs.db
 Desktop.ini
 
-data/documents/*
-!data/documents/.gitkeep
-data/ParcelPilot_Assessment_Data.xlsx
-data/vector_db/
 *.duckdb
 *.duckdb.wal
 *.sqlite

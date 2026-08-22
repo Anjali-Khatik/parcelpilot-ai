@@ -49,11 +49,11 @@ COPY requirements.txt .
 RUN python -m pip install --no-index --find-links=/wheels -r requirements.txt \
     && rm -rf /wheels
 
-# Copy application assets only. Assessment data is intentionally mounted or
-# copied by the deployment environment, not baked into the image by default.
+# Copy application assets and bundled assessment data into the image.
 COPY app ./app
 COPY scripts ./scripts
 COPY docs ./docs
+COPY data ./data
 COPY README.md LICENSE .env.example ./
 
 RUN mkdir -p data/documents data/vector_db \
