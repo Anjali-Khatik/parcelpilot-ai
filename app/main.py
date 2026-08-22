@@ -190,14 +190,14 @@ def _render_resource_warnings(resources: GraphResources) -> None:
         st.warning(
             "Groq is not fully configured. The app will use deterministic fallback "
             f"where possible. Details: {llm_warning}",
-            icon="!",
+            icon="⚠️",
         )
     if database_error or resources.database is None:
         st.error(
             "Structured workbook data is unavailable. Place the assessment workbook "
             f"at `{DEFAULT_WORKBOOK_PATH}` and install required dependencies. "
             f"Details: {database_error or 'database not initialized'}",
-            icon="!",
+            icon="⚠️",
         )
 
 
@@ -372,7 +372,7 @@ def _render_pending_action_controls(resources: GraphResources) -> None:
     if pending_action is None:
         return
 
-    st.warning("A state-changing action is prepared but not executed.", icon="!")
+    st.warning("A state-changing action is prepared but not executed.", icon="⚠️")
     _render_action_summary(pending_action.action_result)
 
     confirm_col, cancel_col = st.columns(2)
