@@ -1,0 +1,63 @@
+# =========================
+# LLM / Agent
+# =========================
+langgraph
+langchain
+langchain-core
+langchain-groq
+groq
+openai
+
+# =========================
+# LLM / Embeddings
+# =========================
+sentence-transformers
+transformers
+torch
+torchvision
+
+# =========================
+# Document Processing
+# =========================
+pypdf
+python-docx
+openpyxl
+
+# =========================
+# Retrieval
+# =========================
+chromadb
+rank-bm25
+
+# =========================
+# Data Processing
+# =========================
+pandas
+numpy
+duckdb
+
+# =========================
+# API / Application
+# =========================
+fastapi
+uvicorn
+streamlit
+
+# =========================
+# Configuration
+# =========================
+python-dotenv
+pydantic
+pydantic-settings
+
+# =========================
+# Testing
+# =========================
+pytest
+pytest-asyncio
+
+# =========================
+# Utilities
+# =========================
+httpx
+tenacity

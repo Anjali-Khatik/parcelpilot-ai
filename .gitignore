@@ -1,0 +1,63 @@
+.env
+.env.*
+!.env.example
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Test cache
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+.fleet/
+*.code-workspace
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local app data
+data/vector_db/
+*.duckdb
+*.duckdb.wal
+*.sqlite
+*.sqlite3
+
+# Assessment data pack
+data/documents/*
+!data/documents/.gitkeep
+data/ParcelPilot_Assessment_Data.xlsx
+!data/.gitkeep
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Build / distribution output
+build/
+dist/
+site/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
