@@ -209,7 +209,7 @@ The loader:
 
 - reads all workbook sheets
 - normalizes sheet and column names
-- extracts dataset snapshot/reference time from README
+- extracts dataset snapshot/reference time from the workbook `readme` sheet
 - validates required sheets and basic integrity
 - parses obvious datetime columns
 

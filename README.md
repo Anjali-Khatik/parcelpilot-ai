@@ -122,7 +122,7 @@ data/documents/
 data/ParcelPilot_Assessment_Data.xlsx
 ```
 
-The repository `.gitignore` and `.dockerignore` exclude the supplied PDFs, workbook, ChromaDB files, and DuckDB runtime files by default.
+The repository `.gitignore` excludes the supplied PDFs, workbook, ChromaDB files, and DuckDB runtime files by default.
 
 ## Environment Variables
 
@@ -315,15 +315,3 @@ Alerts include affected records, supporting metrics, and the dataset snapshot/re
 ## AI Tool Usage
 
 AI coding tools such as Codex were used for implementation assistance, debugging, tests, documentation drafting, and review. Architecture/requirements interpretation, product judgment, and final validation were controlled by the candidate.
-
-## Demo
-
-Hosted application link: TBD
-
-Demo video link: TBD
-
-## License
-
-See [LICENSE](LICENSE) for repository licensing information.
-
-Any project license applies to original source code in this repository only. It does not grant rights to redistribute the supplied ParcelPilot assessment PDFs, Excel workbook, or any other external assessment data pack unless those materials are separately licensed for redistribution.
